@@ -1,0 +1,575 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced Portfolio | Prasanna</title>
+    <meta name="description" content="Professional portfolio showcasing my skills, projects, and experience">
+    <meta name="keywords" content="portfolio, web developer, designer, your skills">
+    <meta name="author" content="Prasannadevi S">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.css">
+    <link rel="stylesheet" href="styles.css">
+        <!-- Add React dependencies -->
+        <script src="https://unpkg.com/react@18/umd/react.development.js"></script>
+        <script src="https://unpkg.com/react-dom@18/umd/react-dom.development.js"></script>
+        <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script>
+    
+</head>
+<body>
+    <div id="react-root"></div>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Navigation -->
+    <nav>
+        <a href="#" class="logo">Portfolio</a>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#testimonials">Testimonials</a>
+            <a href="#blog">Blog</a>
+            <a href="#contact">Contact</a>
+        </div>
+        <div>
+            <select class="language-selector" id="languageSelector">
+                <option value="en">English</option>
+                <option value="es">Español</option>
+                <option value="fr">Français</option>
+                <option value="de">Deutsch</option>
+            </select>
+            <button class="theme-toggle" id="themeToggle">
+                <i class="fas fa-moon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Hi, I'm <span>Prasannadevi</span></h1>
+            <p>A passionate web developer creating beautiful, functional websites and applications that deliver exceptional user experiences.</p>
+            <a href="#contact" class="cta-button">Get In Touch</a>
+            <a href="Basic_Resume.docx.pdf" class="resume-btn" download>
+                <i class="fas fa-download"></i> Download Resume
+            </a>
+        </div>
+        <div class="hero-image">
+            <img src="cropped_image (1).png" alt="Prasannadevi">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-content">
+            <div class="about-text">
+                <p>I'm a full-stack developer with 5+ years of experience building web applications. My expertise includes JavaScript, React, Node.js, and modern CSS frameworks.</p>
+                <p>I'm passionate about creating intuitive user interfaces and solving complex problems with clean, efficient code. When I'm not coding, you can find me hiking, reading, or experimenting with new technologies.</p>
+                <p>My approach combines technical skills with creative problem-solving to deliver solutions that meet both business objectives and user needs.</p>
+            </div>
+            <div class="about-image">
+                <img src="about.jpeg" alt="About Me">
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section" id="skills">
+        <h2 class="section-title">My Skills</h2>
+        <div class="skills-container">
+            <div class="skill-category">
+                <h3>Frontend</h3>
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>HTML5</span>
+                        <span>95%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 95%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>CSS3</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 90%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>JavaScript</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 85%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>React</span>
+                        <span>80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 80%"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3>Backend</h3>
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>Node.js</span>
+                        <span>85%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 85%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>Express</span>
+                        <span>80%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 80%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>MongoDB</span>
+                        <span>75%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 75%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>SQL</span>
+                        <span>70%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 70%"></div>
+                    </div>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3>Tools & Other</h3>
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>Git</span>
+                        <span>90%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 90%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>Figma</span>
+                        <span>75%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 75%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>Docker</span>
+                        <span>65%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 65%"></div>
+                    </div>
+                </div>
+                <div class="skill-item">
+                    <div class="skill-name">
+                        <span>AWS</span>
+                        <span>60%</span>
+                    </div>
+                    <div class="skill-bar">
+                        <div class="skill-progress" style="width: 60%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+   <!-- Projects Section -->
+   <section class="section" id="projects">
+    <h2 class="section-title">My Projects</h2>
+    <div class="project-filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="frontend">Frontend</button>
+        <button class="filter-btn" data-filter="backend">Backend</button>
+        <button class="filter-btn" data-filter="fullstack">Fullstack</button>
+    </div>
+    <div class="projects-grid">
+        <div class="project-card" data-category="fullstack">
+            <div class="project-image">
+                <img src="E-Commerce.jpeg" alt="Project 1">
+            </div>
+            <div class="project-info">
+                <h3>E-commerce Platform</h3>
+                <div class="project-tags">
+                    <span class="project-tag">React</span>
+                    <span class="project-tag">Node.js</span>
+                    <span class="project-tag">MongoDB</span>
+                </div>
+                <p>A full-featured e-commerce platform with product listings, cart functionality, and secure checkout.</p>
+                <div class="project-links">
+                    <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                    <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+                </div>
+            </div>
+        </div>
+        <div class="project-card" data-category="frontend">
+            <div class="project-image">
+                <img src="weather.jpeg" alt="Project 2">
+            </div>
+            <div class="project-info">
+                <h3>Weather Dashboard</h3>
+                <div class="project-tags">
+                    <span class="project-tag">JavaScript</span>
+                    <span class="project-tag">API</span>
+                    <span class="project-tag">CSS3</span>
+                </div>
+                <p>A responsive weather application that displays current and forecasted weather data for any location.</p>
+                <div class="project-links">
+                    <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                    <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+                </div>
+            </div>
+        </div>
+        <div class="project-card" data-category="backend">
+            <div class="project-image">
+                <img src="API.jpeg" alt="Project 3">
+            </div>
+            <div class="project-info">
+                <h3>RESTful API</h3>
+                <div class="project-tags">
+                    <span class="project-tag">Node.js</span>
+                    <span class="project-tag">Express</span>
+                    <span class="project-tag">MongoDB</span>
+                </div>
+                <p>A secure RESTful API with authentication, authorization, and CRUD operations for a blog platform.</p>
+                <div class="project-links">
+                    <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Docs</a>
+                    <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+                </div>
+            </div>
+        </div>
+        <div class="project-card" data-category="fullstack">
+            <div class="project-image">
+                <img src="TASK.jpeg" alt="Project 4">
+            </div>
+            <div class="project-info">
+                <h3>Task Management App</h3>
+                <div class="project-tags">
+                    <span class="project-tag">React</span>
+                    <span class="project-tag">Redux</span>
+                    <span class="project-tag">Firebase</span>
+                </div>
+                <p>A collaborative task management application with real-time updates and team features.</p>
+                <div class="project-links">
+                    <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                    <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+                </div>
+            </div>
+        </div>
+        <div class="project-card" data-category="frontend">
+            <div class="project-image">
+                <img src="Portfolio.jpeg" alt="Project 5">
+            </div>
+            <div class="project-info">
+                <h3>Portfolio Template</h3>
+                <div class="project-tags">
+                    <span class="project-tag">HTML5</span>
+                    <span class="project-tag">CSS3</span>
+                    <span class="project-tag">JavaScript</span>
+                </div>
+                <p>A responsive portfolio template with modern design and smooth animations.</p>
+                <div class="project-links">
+                    <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Live Demo</a>
+                    <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+                </div>
+            </div>
+        </div>
+        <div class="project-card" data-category="backend">
+            <div class="project-image">
+                <img src="Authen.jpeg" alt="Project 6">
+            </div>
+            <div class="project-info">
+                <h3>Authentication Service</h3>
+                <div class="project-tags">
+                    <span class="project-tag">Node.js</span>
+                    <span class="project-tag">JWT</span>
+                    <span class="project-tag">Redis</span>
+                </div>
+                <p>A microservice for user authentication with email verification and password reset functionality.</p>
+                <div class="project-links">
+                    <a href="#" class="project-link"><i class="fas fa-external-link-alt"></i> Docs</a>
+                    <a href="#" class="project-link"><i class="fab fa-github"></i> Code</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+    <!-- Testimonials Section -->
+    <section class="section" id="testimonials">
+        <h2 class="section-title">Testimonials</h2>
+        <div class="testimonials-container">
+            <div class="swiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <p>"Working with Prasanna was an absolute pleasure. Their attention to detail and problem-solving skills helped us deliver our project ahead of schedule. The code quality was exceptional."</p>
+                            </div>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">
+                                    <img src="https://randomuser.me/api/portraits/men/32.jpg" alt="John Smith">
+                                </div>
+                                <div class="author-info">
+                                    <h4>John Smith</h4>
+                                    <p>CEO, Tech Solutions</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <p>"Prasannadevi transformed our outdated website into a modern platform that improved our conversion rates by 40%. Their communication was excellent throughout the project."</p>
+                            </div>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">
+                                    <img src="https://randomuser.me/api/portraits/women/44.jpg" alt="Sarah Johnson">
+                                </div>
+                                <div class="author-info">
+                                    <h4>Sarah Johnson</h4>
+                                    <p>Marketing Director</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="swiper-slide">
+                        <div class="testimonial-card">
+                            <div class="testimonial-content">
+                                <p>"The API developed by Prasanna was robust and well-documented. It integrated seamlessly with our existing systems and has been running flawlessly for over a year now."</p>
+                            </div>
+                            <div class="testimonial-author">
+                                <div class="author-avatar">
+                                    <img src="https://randomuser.me/api/portraits/men/75.jpg" alt="Michael Chen">
+                                </div>
+                                <div class="author-info">
+                                    <h4>Michael Chen</h4>
+                                    <p>CTO, DataSystems</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="swiper-pagination"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="section" id="blog">
+        <h2 class="section-title">Latest Articles</h2>
+        <div class="blog-grid">
+            <article class="blog-card">
+                <div class="blog-image">
+                    <img src="react.jpeg" alt="React Optimization">
+                </div>
+                <div class="blog-content">
+                    <span class="blog-date">June 15, 2024</span>
+                    <h3>Optimizing React Performance</h3>
+                    <p class="blog-excerpt">Learn advanced techniques to improve your React application's performance and reduce load times.</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </article>
+            <article class="blog-card">
+                <div class="blog-image">
+                    <img src="css.jpeg" alt="CSS Grid">
+                </div>
+                <div class="blog-content">
+                    <span class="blog-date">May 28, 2024</span>
+                    <h3>Mastering CSS Grid Layout</h3>
+                    <p class="blog-excerpt">A comprehensive guide to creating complex layouts with CSS Grid in modern web design.</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </article>
+            <article class="blog-card">
+                <div class="blog-image">
+                    <img src="node.jpeg" alt="Node.js Security">
+                </div>
+                <div class="blog-content">
+                    <span class="blog-date">April 10, 2024</span>
+                    <h3>Node.js Security Best Practices</h3>
+                    <p class="blog-excerpt">Essential security measures every Node.js developer should implement in their applications.</p>
+                    <a href="#" class="read-more">Read More <i class="fas fa-arrow-right"></i></a>
+                </div>
+            </article>
+        </div>
+        <div class="blog-cta">
+            <a href="#" class="cta-button">View All Articles</a>
+        </div>
+    </section>
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <h2 class="section-title">Get In Touch</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-envelope"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Email</h4>
+                        <a href="prasannadevi@gmail.com">prasannadevi@gmail.com</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-phone"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Phone</h4>
+                        <a href="tel:">+91 9876543210</a>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <div class="contact-icon">
+                        <i class="fas fa-map-marker-alt"></i>
+                    </div>
+                    <div class="contact-details">
+                        <h4>Location</h4>
+                        <p>Vellore,TamilNadu</p>
+                    </div>
+                </div>
+                <div class="social-links">
+                    <a href="https://github.com/prasanna" class="social-link"><i class="fab fa-github"></i></a>
+                    <a href="https://www.linkedin.com/in/prasanna" class="social-link"><i class="fab fa-linkedin"></i></a>
+                    <a href="x.com" class="social-link"><i class="fab fa-twitter"></i></a>
+                    <a href="https://dribbble.com/" class="social-link"><i class="fab fa-dribbble"></i></a>
+                </div>
+            </div>
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Your Name</label>
+                    <input type="text" id="name" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" class="form-control" required>
+                </div>
+                <div class="form-group">
+                    <label for="message">Your Message</label>
+                    <textarea id="message" class="form-control" rows="5" required></textarea>
+                </div>
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">Prasanna</div>
+            <p class="footer-text">Creating digital experiences that make an impact</p>
+            <div class="footer-social">
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; <span id="year"></span> Prasanna. All rights reserved.
+        </div>
+    </footer>
+
+    <!-- AI Chatbot -->
+    <div class="chatbot-container">
+        <div class="chatbot-toggle" id="chatbotToggle">
+            <i class="fas fa-robot"></i>
+        </div>
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+                <h3>FAQ Bot</h3>
+                <button class="chatbot-close" id="chatbotClose">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="chatbot-messages" id="chatbotMessages">
+                <div class="message bot-message">
+                    Hi there! I can answer questions about my work. What would you like to know?
+                </div>
+            </div>
+            <div class="chatbot-input">
+                <input type="text" id="chatbotInput" placeholder="Ask me something...">
+                <button id="chatbotSend"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </div>
+    </div>
+    <script type="text/babel">
+        document.addEventListener('DOMContentLoaded', function() {
+        });
+         // React component for the Projects section
+         function ProjectsFilter() {
+            const [activeFilter, setActiveFilter] = React.useState('all');
+            
+            const filterProjects = (filter) => {
+                setActiveFilter(filter);
+                const projectCards = document.querySelectorAll('.project-card');
+                projectCards.forEach(card => {
+                    if (filter === 'all' || card.getAttribute('data-category') === filter) {
+                        card.style.display = 'block';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            };
+         }
+
+        // React component for the Testimonials slider
+        function TestimonialSlider() {
+            React.useEffect(() => {
+                new Swiper('.swiper', {
+                    loop: true,
+                    autoplay: { delay: 5000, disableOnInteraction: false },
+                    pagination: { el: '.swiper-pagination', clickable: true }
+                });
+            }, []);
+
+            return null; // This component just initializes Swiper
+        }
+
+        // Render React components
+        ReactDOM.render(
+            <>
+                <ProjectsFilter />
+                <TestimonialSlider />
+            </>,
+            document.getElementById('react-root')
+        );
+    </script>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@9/swiper-bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
